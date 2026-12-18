@@ -131,7 +131,7 @@ http://103.151.60.162:2122/play/b7i9/web.m3u8?device=web-playlist&token=w.179761
 http://103.151.60.162:2122/play/b7zx/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
 #EXTINF:-1 tvg-id="bod8" tvg-name="Zee Bangla HD" tvg-logo="http://103.151.60.162:2122/logos/Zee%20Bangla%20HD.png?v=1796457811233" group-title="Bangla",Zee Bangla HD
 http://103.151.60.162:2122/play/bod8/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
-#EXTINF:-1 tvg-id="buss" tvg-name="UDP 228.2.2.2:1094 #2817" tvg-logo="" group-title="Others",UDP 228.2.2.2:1094 #2817
+#EXTINF:-1 tvg-id="buss" tvg-name="Zee Bangla" tvg-logo="http://103.151.60.162:2122/logos/Zee%20Bangla%20HD.png" group-title="Bangla",Zee Bangla
 http://103.151.60.162:2122/play/buss/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
 #EXTINF:-1 tvg-id="b1xk" tvg-name="Jalsha Movies HD" tvg-logo="http://103.151.60.162:2122/logos/Jalsha%20Movies%20HD.png?v=1796457811245" group-title="Movies",Jalsha Movies HD
 http://103.151.60.162:2122/play/b1xk/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
@@ -157,3 +157,5 @@ http://103.151.60.162:2122/play/b2s9/web.m3u8?device=web-playlist&token=w.179761
 http://103.151.60.162:2122/play/bvv1/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
 #EXTINF:-1 tvg-id="tsports-fhd" tvg-name="T Sports FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiJzpZAcltkRfl83OhkAi9zQDG3nYvrGYXBcNQVslMHGh9_mz0rc43oPBd&s=10" group-title="Sports",T Sports FHD
 http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
+#EXTINF:-1 tvg-id="btv-national" tvg-name="BTV National 2" tvg-logo="https://www.jagobd.com/wp-content/uploads/2017/08/btvctg.png?x89217" group-title="Bangla",BTV National 2
+https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
