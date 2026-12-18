@@ -159,3 +159,9 @@ http://103.151.60.162:2122/play/bvv1/web.m3u8?device=web-playlist&token=w.179761
 http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
 #EXTINF:-1 tvg-id="btv-national" tvg-name="BTV National 2" tvg-logo="https://www.jagobd.com/wp-content/uploads/2017/08/btvctg.png?x89217" group-title="Bangla",BTV National 2
 https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
+#EXTINF:-1 tvg-name="24/7 Anime" tvg-logo="https://d2y2efdi5wgkcl.cloudfront.net/fit-in/1600x900/media-io/2025/5/8/anime_24_7_thumbnail.db105fd9.png" group-title="Anime",24/7 Anime
+https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Anime x HIDIVE" tvg-logo="https://i.imgur.com/v0BlxCa.png" group-title="Anime",Anime x HIDIVE
+https://d3f088nnrrvkwf.cloudfront.net/v1/amc_anime_x_hidive_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-name="FilmRise Anime" tvg-logo="https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Fcff7361f-e0ba-4aeb-9251-9530f4eb1d80%2FFilmRise_Anime_1500x1000_Light_Logo.png" group-title="Anime",FilmRise Anime
+https://dvu7aia8rjlfm.cloudfront.net/master.m3u8
