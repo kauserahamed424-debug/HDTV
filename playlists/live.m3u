@@ -1,75 +1,159 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2023/04/Animal-Planet-Logo.png" group-title="International",Animal Planet
-http://103.151.60.162:2122/play/bjc1/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/46/1/bbc-world-news-2022-logo-png_seeklogo-467195.png" group-title="News",BBC World
-http://103.151.60.162:2122/play/bw05/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_BANGLA/images/LOGO_HD/image.png" group-title="Entertainment",Colors Bangla HD
-http://103.151.60.162:2122/play/bliq/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_TAMIL/images/LOGO_HD/image.png" group-title="Entertainment",Colors HD
-http://103.151.60.162:2122/play/b801/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/34/Colors_Infinity.png" group-title="Entertainment",Colors Infinity HD
-http://103.151.60.162:2122/play/bnjd/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://assets-prod.services.toffeelive.com/AS6s-JQBv9knK3AHDTZb/posters/eab8fd0f-9351-464c-b45e-332f38b49f4b.webp" group-title="General",Discovery Science
-https://prod-linear-media.toffeelive.com/cdn/live/discovery_science/playlist.m3u8?edge-cache-token=Expires=1796128232~Starts=1796124632~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=KsGYcI-TaohAUaOEOUfNpUCVQEaLcQnLYDyz6-SAZT5mzpUULSUuvEGYXPEh72WsL90UOM31NubUlvs3CsfBBQ
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/960px-2024_Disney_Channel_text_logo.svg.png" group-title="International",Disney International
-http://103.151.60.162:2122/play/bpbb/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/960px-2024_Disney_Jr._Logo.svg.png" group-title="International",Disney Jr
-http://103.151.60.162:2122/play/bwnh/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/CLc3cGpJ/ENTER-10-BANGLA.jpg" group-title="Entertainment",Enter 10 Bangla
-http://103.151.60.162:2122/play/boe4/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://assets-prod.services.toffeelive.com/Uy6Q-JQBv9knK3AHcDUQ/posters/01709bcd-6d53-4710-a64f-bc49cecf1d61.webp" group-title="Sports",Eurosport HD
-http://103.151.60.162:2122/play/bae0/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="Movies",HBO HD
-http://103.151.60.162:2122/play/b37l/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ulHoqlP.png" group-title="General",History 18
-http://103.151.60.162:2122/play/bj4m/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_CINEPLEX_SUPERHITS/images/LOGO_HD/image.png" group-title="Movies",Hits
-http://103.151.60.162:2122/play/b5wa/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://www.myrepublic.co.id/_next/static/media/hits-movies.26dd434a.png" group-title="Movies",HITS MOVIES
-http://103.151.60.162:2122/play/b9v0/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://img.dishanywhere.com/dish/d4/fa/d4fafde4597d7446a530b923f3bb4ed7.jpg" group-title="Entertainment",Hum Sitary
-http://103.151.60.162:2122/play/bo00/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://png.pngitem.com/pimgs/s/520-5200384_jalsha-movies-live-tv-hd-png-download.png" group-title="Entertainment",Jalsha Movies SD
-http://103.151.60.162:2122/play/bzwf/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://mondial.tv/wp-content/uploads/2025/06/KSA-Sport.png" group-title="Sports",KSA Sport 1
-http://103.151.60.162:2122/play/bd1k/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/63c6e6919e9ed0aa7a6fc1a3cffd5243.png" group-title="Movies",Movies Now HD
-http://103.151.60.162:2122/play/b3yb/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYw75ZuRza12CI5FoGk85ys0mW9sIwLjamSSe_RmL5RlXtzwi48kql7jmF&s=10" group-title="International",Nat Geo Wild HD
-http://103.151.60.162:2122/play/bmoe/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdDfsaMt1uDDm-vRs8JfIpU0xXkICg3fkRaT2s58r10spNcNZMxFb0GPRX&s=10" group-title="International",Nick
-http://103.151.60.162:2122/play/bxyc/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZckwHaaEUk_NT1zBLyYOgJSipQyZi_SE9t6YTJmCyqwbSUdC9e7bU_26T&s=10" group-title="International",Nickelodeon
-http://103.151.60.162:2122/play/buon/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/logos/channel/logos/uzzwmq.png" group-title="Entertainment",Ruposhi Bangla
-http://103.151.60.162:2122/play/bebi/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://assets.the-afc.com/broadcasters/SkyNet_MRP_CMYK.png?source=url" group-title="Sports",SKYNET SPORTS
-http://103.151.60.162:2122/play/b5js/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONIC/images/LOGO_HD/image.png" group-title="International",SONIC
-http://103.151.60.162:2122/play/bqpd/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8b2084eDCqL4ALdFimwE5MSO81HUYv36FVr6ejTbmPw&s=10" group-title="Entertainment",Sony Max
-http://103.151.60.162:2122/play/bvfo/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://assets-prod.services.toffeelive.com/Ly6C-JQBv9knK3AHOjXt/posters/252e64ca-8d99-46e7-a951-e10c1703c11d.webp" group-title="Entertainment",Sony PIX HD
-https://prod-linear-media.toffeelive.com/cdn/live/sonypix_hd/playlist.m3u8?edge-cache-token=Expires=1796128232~Starts=1796124632~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNTg0NmVmMTAtMzgzYS00YjlhLThhZTAtNGZiMTEzNWIxNTVkIn0~Signature=KsGYcI-TaohAUaOEOUfNpUCVQEaLcQnLYDyz6-SAZT5mzpUULSUuvEGYXPEh72WsL90UOM31NubUlvs3CsfBBQ
-#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/b02e7be82b9b488e5a79b0f7e8f7ca1c.png" group-title="Entertainment",Sony SET HD
-http://103.151.60.162:2122/play/b18x/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_muYk3H6cceCnfb1MkJ0MP0ZFyLlIElpCXstEyfm-svPO0=s900-c-k-c0x00ffffff-no-rj" group-title="Movies",Star Gold
-http://103.151.60.162:2122/play/bxaa/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_muYk3H6cceCnfb1MkJ0MP0ZFyLlIElpCXstEyfm-svPO0=s900-c-k-c0x00ffffff-no-rj" group-title="Movies",Star Gold 2 HD
-http://103.151.60.162:2122/play/bfc4/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnR2fBrHHukTciGX9NZPq6Mzbftb2h7VKjiL1HH23VuA&s=10" group-title="Movies",STAR GOLD HD
-http://103.151.60.162:2122/play/btmz/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/2yhw5M0c/20241005-170916.png" group-title="Sports",Star Sports 2 DL
-http://103.151.60.162:2122/play/bqj2/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b8/Sun_Bangla_Logo_2026_01.png" group-title="Entertainment",Sun Bangla HD
-http://103.151.60.162:2122/play/bvv5/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://www.thepapare.com/wp-content/uploads/Logo-01-1.png" group-title="Sports",ThePapare 1
-http://103.151.60.162:2122/play/buvm/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://www.thepapare.com/wp-content/uploads/Logo-01-1.png" group-title="Sports",ThePapare 2
-http://103.151.60.162:2122/play/bksz/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png" group-title="General",Travelxp HD
-http://103.151.60.162:2122/play/b96j/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/nhVXfN2N/Unite8-Sports-1.png" group-title="Sports",Unite8 SD1
-http://103.151.60.162:2122/play/b2xt/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGMm0ClqfPl1y_hiUfiA-IWdNhtNT-lsFdogky7mUAuw&s=10" group-title="International",WWE 24/7
-http://103.151.60.162:2122/play/bifa/web.m3u8?device=web-l86rzfyp&token=w.1796169614.14Mod_ilLisBlzGgghsOEU
+#EXTINF:-1 tvg-id="bnqe" tvg-name="Unite8 SD1" tvg-logo="https://i.postimg.cc/nhVXfN2N/Unite8-Sports-1.png" group-title="Sports",Unite8 SD1
+http://103.151.60.162:2122/play/bnqe/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bfj1" tvg-name="PTV-SPORTS-HD" tvg-logo="http://103.151.60.162:2122/logos/PTV-SPORTS-HD.png?v=1796457789104" group-title="Sports",PTV-SPORTS-HD
+http://103.151.60.162:2122/play/bfj1/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="b8di" tvg-name="Enterr10 Bangla" tvg-logo="http://103.151.60.162:2122/logos/Enterr10%20Bangla.png?v=1796457789784" group-title="Bangla",Enterr10 Bangla
+http://103.151.60.162:2122/play/b8di/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bhxm" tvg-name="Bein Sport 1" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_02eb54f07cbc8c01db3c545aca60d37c_playmist_4g.jpg" group-title="Sports",Bein Sport 1
+http://103.151.60.162:2122/play/bhxm/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="ba4t" tvg-name="Bein Sport 2" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_d42ab13fe207d824670f04d717bfd88b_playmist_mbein_sports_m.jpg" group-title="Sports",Bein Sport 2
+http://103.151.60.162:2122/play/ba4t/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bj95" tvg-name="Sony Sports  Ten 1" tvg-logo="http://103.151.60.162:2122/logos/Sony%20Sports%20Ten%201.png?v=1796457789844" group-title="Sports",Sony Sports  Ten 1
+http://103.151.60.162:2122/play/bj95/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bqln" tvg-name="Sony Sports 2" tvg-logo="https://assets-prod.services.toffeelive.com/sy5m-JQBv9knK3AHYTTk/posters/5e40bf0e-633f-4d37-a3b2-3d606f0ac19a.png" group-title="Sports",Sony Sports 2
+http://103.151.60.162:2122/play/bqln/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="b9yb" tvg-name="Al Jazeera" tvg-logo="http://103.151.60.162:2122/logos/Al%20Jazeera.png?v=1796457789916" group-title="News",Al Jazeera
+http://103.151.60.162:2122/play/b9yb/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bfuv" tvg-name="CNN" tvg-logo="http://103.151.60.162:2122/logos/CNN.png?v=1796457796944" group-title="News",CNN
+http://103.151.60.162:2122/play/bfuv/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="blz3" tvg-name="HBO HD" tvg-logo="http://103.151.60.162:2122/logos/HBO%20HD.png?v=1796457797076" group-title="Movies",HBO HD
+http://103.151.60.162:2122/play/blz3/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bljr" tvg-name="SRK TV" tvg-logo="http://103.151.60.162:2122/logos/SRK%20TV.jpg?v=1796457797724" group-title="Others",SRK TV
+http://103.151.60.162:2122/play/bljr/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="b3bi" tvg-name="Ten Cricket" tvg-logo="http://103.151.60.162:2122/logos/Ten%20Cricket.png?v=1796457798016" group-title="Sports",Ten Cricket
+http://103.151.60.162:2122/play/b3bi/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bee1" tvg-name="WWE 24*7" tvg-logo="http://103.151.60.162:2122/logos/WWE%2024%207.png?v=1796457798988" group-title="Sports",WWE 24*7
+http://103.151.60.162:2122/play/bee1/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bbor" tvg-name="BBC World" tvg-logo="https://images.seeklogo.com/logo-png/46/1/bbc-world-news-2022-logo-png_seeklogo-467195.png" group-title="News",BBC World
+http://103.151.60.162:2122/play/bbor/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bhi0" tvg-name="ThePapare 1" tvg-logo="http://103.151.60.162:2122/logos/ThePapare%201.png?v=1796457799264" group-title="Sports",ThePapare 1
+http://103.151.60.162:2122/play/bhi0/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bv9k" tvg-name="ThePapare 2" tvg-logo="http://103.151.60.162:2122/logos/ThePapare%202.png?v=1796457799516" group-title="Sports",ThePapare 2
+http://103.151.60.162:2122/play/bv9k/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bkfd" tvg-name="Star Plus" tvg-logo="http://103.151.60.162:2122/logos/Star%20Plus.png?v=1796457799668" group-title="Indian",Star Plus
+http://103.151.60.162:2122/play/bkfd/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bhfn" tvg-name="Bein Xtra" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_d42ab13fe207d824670f04d717bfd88b_playmist_mbein_sports_m.jpg" group-title="Sports",Bein Xtra
+http://103.151.60.162:2122/play/bhfn/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bw0o" tvg-name="Hum Sitary" tvg-logo="https://img.dishanywhere.com/dish/d4/fa/d4fafde4597d7446a530b923f3bb4ed7.jpg" group-title="Pakistani",Hum Sitary
+http://103.151.60.162:2122/play/bw0o/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="b3ze" tvg-name="Star Sports 2 DL" tvg-logo="https://i.postimg.cc/2yhw5M0c/20241005-170916.png" group-title="Sports",Star Sports 2 DL
+http://103.151.60.162:2122/play/b3ze/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bb7t" tvg-name="Star Jalsha" tvg-logo="http://103.151.60.162:2122/logos/Star%20Jalsha.png?v=1796457799784" group-title="Bangla",Star Jalsha
+http://103.151.60.162:2122/play/bb7t/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="blrw" tvg-name="History 18" tvg-logo="http://103.151.60.162:2122/logos/History%2018.png?v=1796457799936" group-title="Documentary",History 18
+http://103.151.60.162:2122/play/blrw/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="b2nv" tvg-name="Cartoon Network" tvg-logo="http://103.151.60.162:2122/logos/Cartoon%20Network.png?v=1796457800068" group-title="Kids",Cartoon Network
+http://103.151.60.162:2122/play/b2nv/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bzcp" tvg-name="Zee Bangla E" tvg-logo="http://103.151.60.162:2122/logos/Zee%20Bangla%20HD.png?v=1796457811233" group-title="Bangla",Zee Bangla E
+http://103.151.60.162:2122/play/bzcp/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="badh" tvg-name="Zee Cinema HD" tvg-logo="http://103.151.60.162:2122/logos/Zee%20Cinema%20HD.png?v=1796457800140" group-title="Movies",Zee Cinema HD
+http://103.151.60.162:2122/play/badh/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bi3j" tvg-name="Disney Jr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/960px-2024_Disney_Jr._Logo.svg.png" group-title="Kids",Disney Jr
+http://103.151.60.162:2122/play/bi3j/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="b0jn" tvg-name="Nickelodeon" tvg-logo="http://103.151.60.162:2122/logos/Nickelodeon.png?v=1796457801872" group-title="Kids",Nickelodeon
+http://103.151.60.162:2122/play/b0jn/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="brt5" tvg-name="Disney International" tvg-logo="http://103.151.60.162:2122/logos/Disney%20International.png?v=1796457801928" group-title="Kids",Disney International
+http://103.151.60.162:2122/play/brt5/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bxm7" tvg-name="Pogo" tvg-logo="http://103.151.60.162:2122/logos/Pogo.png?v=1796457802384" group-title="Kids",Pogo
+http://103.151.60.162:2122/play/bxm7/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bjcl" tvg-name="Eurosport" tvg-logo="http://103.151.60.162:2122/logos/Eurosport.png?v=1796457802800" group-title="Sports",Eurosport
+http://103.151.60.162:2122/play/bjcl/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="b1ws" tvg-name="Sun Bangla HD" tvg-logo="http://103.151.60.162:2122/logos/Sun%20Bangla%20HD.png?v=1796457803064" group-title="Bangla",Sun Bangla HD
+http://103.151.60.162:2122/play/b1ws/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bqmc" tvg-name="Sony Sab" tvg-logo="http://103.151.60.162:2122/logos/Sony%20Sab.png?v=1796457803116" group-title="Indian",Sony Sab
+http://103.151.60.162:2122/play/bqmc/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="betd" tvg-name="Travelxp HD" tvg-logo="http://103.151.60.162:2122/logos/Travelxp%20HD.png?v=1796457803348" group-title="Documentary",Travelxp HD
+http://103.151.60.162:2122/play/betd/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bm51" tvg-name="TEN 3" tvg-logo="http://103.151.60.162:2122/logos/TEN%203.png?v=1796457803368" group-title="Sports",TEN 3
+http://103.151.60.162:2122/play/bm51/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="b1i1" tvg-name="Zee TV" tvg-logo="http://103.151.60.162:2122/logos/Zee%20TV.png?v=1796457803436" group-title="Indian",Zee TV
+http://103.151.60.162:2122/play/b1i1/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="b0id" tvg-name="Star Gold 2 HD" tvg-logo="http://103.151.60.162:2122/logos/Star%20Gold%202%20HD.png?v=1796457804144" group-title="Movies",Star Gold 2 HD
+http://103.151.60.162:2122/play/b0id/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bsp0" tvg-name="Eurosport HD" tvg-logo="http://103.151.60.162:2122/logos/Eurosport%20HD.png?v=1796457804204" group-title="Sports",Eurosport HD
+http://103.151.60.162:2122/play/bsp0/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bf0b" tvg-name="SONY MAX HD - Rs 19.00" tvg-logo="https://assets-prod.services.toffeelive.com/Ai51-JQBv9knK3AH_jWs/posters/663e52a6-1a9f-4458-b4aa-7c03d84972f1.webp" group-title="Movies",SONY MAX HD - Rs 19.00
+http://103.151.60.162:2122/play/bf0b/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bnp1" tvg-name="Sony Pix" tvg-logo="http://103.151.60.162:2122/logos/Sony%20Pix.png?v=1796457804216" group-title="Movies",Sony Pix
+http://103.151.60.162:2122/play/bnp1/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bz5y" tvg-name="SKYNET SPORTS" tvg-logo="http://103.151.60.162:2122/logos/SKYNET%20SPORTS.png?v=1796457804472" group-title="Sports",SKYNET SPORTS
+http://103.151.60.162:2122/play/bz5y/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="b1q9" tvg-name="Star Sports Select 1 HD" tvg-logo="http://103.151.60.162:2122/logos/Star%20Sports%20Select%201%20HD.png?v=1796457804492" group-title="Sports",Star Sports Select 1 HD
+http://103.151.60.162:2122/play/b1q9/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bbgy" tvg-name="Star Sports Select 2 HD" tvg-logo="http://103.151.60.162:2122/logos/Star%20Sports%20Select%202%20HD.png?v=1796457804596" group-title="Sports",Star Sports Select 2 HD
+http://103.151.60.162:2122/play/bbgy/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="blkj" tvg-name="TEN 5 HD" tvg-logo="http://103.151.60.162:2122/logos/TEN%205%20HD.png?v=1796457804620" group-title="Others",TEN 5 HD
+http://103.151.60.162:2122/play/blkj/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bs0m" tvg-name="STar Spor 3" tvg-logo="https://i.postimg.cc/rmQ7XZg7/20241005-170805.png" group-title="Others",STar Spor 3
+http://103.151.60.162:2122/play/bs0m/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="b8zp" tvg-name="sun tv tamil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b8/Sun_Bangla_Logo_2026_01.png" group-title="Indian",sun tv tamil
+http://103.151.60.162:2122/play/b8zp/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bk54" tvg-name="star gold hd" tvg-logo="http://103.151.60.162:2122/logos/star%20gold%20hd.png?v=1796457804628" group-title="Movies",star gold hd
+http://103.151.60.162:2122/play/bk54/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bygo" tvg-name="Star Sports 1 Hindi - Rs 19.00" tvg-logo="https://i.postimg.cc/rmQ7XZg7/20241005-170805.png" group-title="Sports",Star Sports 1 Hindi - Rs 19.00
+http://103.151.60.162:2122/play/bygo/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bra6" tvg-name="KSA Sport 1" tvg-logo="https://mondial.tv/wp-content/uploads/2025/06/KSA-Sport.png" group-title="Sports",KSA Sport 1
+http://103.151.60.162:2122/play/bra6/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bmdi" tvg-name="Animal Planet" tvg-logo="https://assets-prod.services.toffeelive.com/Ny61-JQBv9knK3AHgzZ7/posters/0909b36a-afd5-426a-93b3-4512800977db.webp" group-title="Documentary",Animal Planet
+http://103.151.60.162:2122/play/bmdi/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bi25" tvg-name="Disnep HD International" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/960px-2024_Disney_Channel_text_logo.svg.png" group-title="Others",Disnep HD International
+http://103.151.60.162:2122/play/bi25/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bhdx" tvg-name="Star Gold Romance" tvg-logo="http://103.151.60.162:2122/logos/Star%20Gold%20Romance.png?v=1796457804696" group-title="Movies",Star Gold Romance
+http://103.151.60.162:2122/play/bhdx/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bryg" tvg-name="Discovery Science" tvg-logo="http://103.151.60.162:2122/logos/Discovery%20Science.png?v=1796457807421" group-title="Documentary",Discovery Science
+http://103.151.60.162:2122/play/bryg/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bvjr" tvg-name="HITS MOVIES" tvg-logo="http://103.151.60.162:2122/logos/HITS%20MOVIES.png?v=1796457807837" group-title="Music",HITS MOVIES
+http://103.151.60.162:2122/play/bvjr/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="b32e" tvg-name="SUPER HIT" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUYNPjSIkhgYS_IAwh9RiBLA-uRDRfBnNhjbbUvMAU1KU34qMmG3tiZoQ&s=10" group-title="Others",SUPER HIT
+http://103.151.60.162:2122/play/b32e/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bnoj" tvg-name="Hits" tvg-logo="http://103.151.60.162:2122/logos/Hits.png?v=1796457808049" group-title="Music",Hits
+http://103.151.60.162:2122/play/bnoj/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="b56t" tvg-name="Channel 1" tvg-logo="https://www.jagobd.com/wp-content/uploads/2026/04/Channel1Bangladesh-1-150x150.png?x89217" group-title="Others",Channel 1
+http://103.151.60.162:2122/play/b56t/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bgfi" tvg-name="Nat Geo Wild HD" tvg-logo="http://103.151.60.162:2122/logos/Nat%20Geo%20Wild%20HD.png?v=1796457808117" group-title="Documentary",Nat Geo Wild HD
+http://103.151.60.162:2122/play/bgfi/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bif8" tvg-name="Nick" tvg-logo="http://103.151.60.162:2122/logos/Nick.png?v=1796457810697" group-title="Kids",Nick
+http://103.151.60.162:2122/play/bif8/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bcy9" tvg-name="Sony SET HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/b02e7be82b9b488e5a79b0f7e8f7ca1c.png" group-title="Others",Sony SET HD
+http://103.151.60.162:2122/play/bcy9/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bjcw" tvg-name="Star Movies HD" tvg-logo="http://103.151.60.162:2122/logos/Star%20Movies%20HD.png?v=1796457810777" group-title="Movies",Star Movies HD
+http://103.151.60.162:2122/play/bjcw/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bxuc" tvg-name="Star Movies Select HD" tvg-logo="http://103.151.60.162:2122/logos/Star%20Movies%20Select%20HD.png?v=1796457810869" group-title="Movies",Star Movies Select HD
+http://103.151.60.162:2122/play/bxuc/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="b3pu" tvg-name="STAR Plus HD" tvg-logo="http://103.151.60.162:2122/logos/STAR%20Plus%20HD.png?v=1796457810913" group-title="Indian",STAR Plus HD
+http://103.151.60.162:2122/play/b3pu/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bwv1" tvg-name="BANGLA CINEMA" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_BANGLA/images/LOGO_HD/image.png" group-title="Movies",BANGLA CINEMA
+http://103.151.60.162:2122/play/bwv1/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="b7i9" tvg-name="Ruposhi Bangla" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/logos/channel/logos/uzzwmq.png" group-title="Bangla",Ruposhi Bangla
+http://103.151.60.162:2122/play/b7i9/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="b7zx" tvg-name="Colors Bangla HD" tvg-logo="http://103.151.60.162:2122/logos/Colors%20Bangla%20HD.png?v=1796457810929" group-title="Bangla",Colors Bangla HD
+http://103.151.60.162:2122/play/b7zx/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bod8" tvg-name="Zee Bangla HD" tvg-logo="http://103.151.60.162:2122/logos/Zee%20Bangla%20HD.png?v=1796457811233" group-title="Bangla",Zee Bangla HD
+http://103.151.60.162:2122/play/bod8/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="buss" tvg-name="UDP 228.2.2.2:1094 #2817" tvg-logo="" group-title="Others",UDP 228.2.2.2:1094 #2817
+http://103.151.60.162:2122/play/buss/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="b1xk" tvg-name="Jalsha Movies HD" tvg-logo="http://103.151.60.162:2122/logos/Jalsha%20Movies%20HD.png?v=1796457811245" group-title="Movies",Jalsha Movies HD
+http://103.151.60.162:2122/play/b1xk/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bmfi" tvg-name="Colors HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_TAMIL/images/LOGO_HD/image.png" group-title="Indian",Colors HD
+http://103.151.60.162:2122/play/bmfi/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bzwu" tvg-name="Colors Infinity HD" tvg-logo="http://103.151.60.162:2122/logos/Colors%20Infinity%20HD.png?v=1796457814389" group-title="Indian",Colors Infinity HD
+http://103.151.60.162:2122/play/bzwu/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="b6um" tvg-name="Sony Aath" tvg-logo="http://103.151.60.162:2122/logos/Sony%20Aath.png?v=1796457814401" group-title="Others",Sony Aath
+http://103.151.60.162:2122/play/b6um/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="b7pz" tvg-name="Sonic" tvg-logo="http://103.151.60.162:2122/logos/Sonic.png?v=1796457818081" group-title="Kids",Sonic
+http://103.151.60.162:2122/play/b7pz/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="brmp" tvg-name="Movies Now HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/63c6e6919e9ed0aa7a6fc1a3cffd5243.png" group-title="Movies",Movies Now HD
+http://103.151.60.162:2122/play/brmp/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="b8gk" tvg-name="Star Jalsha HD - Rs 25.00" tvg-logo="http://103.151.60.162:2122/logos/Star%20Jalsha.png?v=1796457799784" group-title="Bangla",Star Jalsha HD - Rs 25.00
+http://103.151.60.162:2122/play/b8gk/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="b80c" tvg-name="Gazi Tv HD" tvg-logo="http://103.151.60.162:2122/logos/Gazi%20Tv%20HD.png?v=1796457819449" group-title="Sports",Gazi Tv HD
+http://103.151.60.162:2122/play/b80c/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="b0i7" tvg-name="T Sports HD" tvg-logo="http://103.151.60.162:2122/logos/T%20Sports%20HD.png?v=1796457819705" group-title="Sports",T Sports HD
+http://103.151.60.162:2122/play/b0i7/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="b2s9" tvg-name="Star Bangla" tvg-logo="http://103.151.60.162:2122/logos/Star%20Jalsha.png?v=1796457799784" group-title="Bangla",Star Bangla
+http://103.151.60.162:2122/play/b2s9/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="bvv1" tvg-name="Nick Jr." tvg-logo="http://103.151.60.162:2122/logos/Nick%20Jr..png?v=1796457822129" group-title="Kids",Nick Jr.
+http://103.151.60.162:2122/play/bvv1/web.m3u8?device=web-playlist&token=w.1797618803.Km4KEnUvBihC0L-rhxH7R1
+#EXTINF:-1 tvg-id="tsports-fhd" tvg-name="T Sports FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiJzpZAcltkRfl83OhkAi9zQDG3nYvrGYXBcNQVslMHGh9_mz0rc43oPBd&s=10" group-title="Sports",T Sports FHD
+http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
